@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Register Suite">
+
+    <test name="Register Tests">
+        <classes>
+            <class name="tests.Register_user"/>
+            <class name="tests.Register_existing_mail"/>
+        </classes>
+    </test>
+
+</suite>

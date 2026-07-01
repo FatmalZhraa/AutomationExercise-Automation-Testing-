@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Automation Suite">
+
+    <suite-files>
+        <suite-file path="Login_Suite.xml"/>
+        <suite-file path="Register_Suite.xml"/>
+        <suite-file path="Contact_Us_Suite.xml"/>
+    </suite-files>
+    
+</suite>

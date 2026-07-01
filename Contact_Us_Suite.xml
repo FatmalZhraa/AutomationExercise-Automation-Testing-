@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite parallel="false" name="Contact us Suite">
+  <test name="Test">
+    <classes>
+      <class name="tests.ContactUs"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-01T04:24:10 EEST" name="Suite" finished-at="2026-07-01T04:24:24 EEST" duration-ms="13300">
+    <groups>
+    </groups>
+    <test started-at="2026-07-01T04:24:10 EEST" name="Test" finished-at="2026-07-01T04:24:24 EEST" duration-ms="13300">
+      <class name="tests.ContactUs">
+        <test-method is-config="true" signature="openWebsite()[pri:0, instance:tests.ContactUs@13e39c73]" started-at="2026-07-01T04:24:10 EEST" name="openWebsite" finished-at="2026-07-01T04:24:17 EEST" duration-ms="6833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openWebsite -->
+        <test-method signature="testRegister_User()[pri:0, instance:tests.ContactUs@13e39c73]" started-at="2026-07-01T04:24:17 EEST" name="testRegister_User" finished-at="2026-07-01T04:24:24 EEST" duration-ms="6203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegister_User -->
+        <test-method is-config="true" signature="closeWebsite()[pri:0, instance:tests.ContactUs@13e39c73]" started-at="2026-07-01T04:24:24 EEST" name="closeWebsite" finished-at="2026-07-01T04:24:24 EEST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeWebsite -->
+      </class> <!-- tests.ContactUs -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
